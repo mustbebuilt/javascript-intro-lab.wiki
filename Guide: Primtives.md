@@ -45,7 +45,7 @@ JavaScript is a versatile language with a set of basic data types known as primi
 
 ### Variable Declarations
 
-In JavaScript, there are three ways to declare variables: `var`, `let`, and `const`.
+In JavaScript, there are three ways to declare variables: `let`, `const` and `var`.
 
 1. **let**:
    - Block-scoped.
