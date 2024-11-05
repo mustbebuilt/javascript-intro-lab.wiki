@@ -59,6 +59,14 @@ The `addEventListener` method is the most versatile and preferred way to handle 
 </script>
 ```
 
+With ES6/ES2015, more succinct syntax was made available with arrow functions.  As such the above could be refactored to:
+
+```javascript
+button.addEventListener('click', ()=> {
+    console.log('Another handler for the same event');
+  });
+```
+
 **Advantages:**
 - Allows multiple handlers for the same event on the same element.
 - Provides more control over the event flow (e.g., capturing and bubbling phases).
